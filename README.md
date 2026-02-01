@@ -136,6 +136,6 @@ MIT © Vũ Thành Trung
 
 **Built with ❤️ using SvelteKit and Cloudflare**
 
-[Documentation](https://kit.svelte.dev/docs) · [Report Bug](https://github.com/your-repo/issues) · [Request Feature](https://github.com/your-repo/issues)
+[Documentation](https://kit.svelte.dev/docs) · [Report Bug](https://github.com/vuthanhtrung2010/cloudflare-d1-svelte-template/issues) · [Request Feature](https://github.com/vuthanhtrung2010/cloudflare-d1-svelte-template/issues)
 
 </div>
